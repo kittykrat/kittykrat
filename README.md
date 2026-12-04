@@ -1,3 +1,3 @@
-### Systems Administrator | Transitioning to Security & Cloud Engineering
+### Infrastructure Administration | Security Operations | Systems Engineering
 
-I am an active systems administrator leveraging an infrastructure background to transition into security engineering and cloud security operations. I use this profile to host individual, production-grade security tools and document my hands-on technical validation.
+I am an IT and cybersecurity professional with five years of experience spanning security operations (SOC), systems administration, and technical support. I leverage this background in threat monitoring, enterprise infrastructure, and offensive research (Hack The Box, HackerOne) to build production-grade defensive tools and automate cloud security controls.
