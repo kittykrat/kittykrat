@@ -1,3 +1,3 @@
-### Infrastructure Administration | Security Operations | Systems Engineering
+### Technical Notes, Research, and Security Labs
 
-I am an IT and cybersecurity professional with five years of experience spanning security operations (SOC), systems administration, and technical support. I leverage this background in threat monitoring, enterprise infrastructure, and offensive research (Hack The Box, HackerOne) to build production-grade defensive tools and automate cloud security controls.
+This profile serves as a central repository for my hands-on security research, offensive notes (Hack The Box / HackerOne), and systems automation scripts. I focus on documenting technical validation, analyzing telemetry, and building utilities at the intersection of systems administration and security operations.
